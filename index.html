@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#05070F" />
+    <meta name="description" content="DevosUS — Building something powerful. A new signal in technology is on the way." />
+    <title>DevosUS — Building something powerful.</title>
+
+    <link rel="icon" type="image/png" href="logo.png" />
+
+    <!-- Fonts: Unbounded (display, geometric-futuristic) + Manrope (body, refined) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;500;700;800&family=Manrope:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <!-- Ambient background layers -->
+    <div class="bg-layer bg-mesh" aria-hidden="true"></div>
+    <div class="bg-layer bg-grid" aria-hidden="true"></div>
+    <div class="bg-layer bg-noise" aria-hidden="true"></div>
+    <div class="bg-layer bg-orb bg-orb--1" aria-hidden="true"></div>
+    <div class="bg-layer bg-orb bg-orb--2" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+
+    <!-- Top navigation bar -->
+    <header class="topbar" data-reveal>
+        <div class="topbar__inner">
+            <a class="brandmark" href="#top" aria-label="DevosUS home">
+                <img src="logo.png" alt="" class="brandmark__img" />
+                <span class="brandmark__text">DevosUS</span>
+            </a>
+            <div class="status-pill" role="status" aria-live="polite">
+                <span class="status-pill__dot"></span>
+                <span class="status-pill__label">Systems online</span>
+                <span class="status-pill__sep">/</span>
+                <span class="status-pill__mono">IN&nbsp;DEVELOPMENT</span>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero__ring" aria-hidden="true"></div>
+            <div class="hero__ring hero__ring--2" aria-hidden="true"></div>
+
+            <div class="hero__logo-wrap" data-reveal data-reveal-delay="100">
+                <div class="hero__logo-halo" aria-hidden="true"></div>
+                <img src="logo.png" alt="DevosUS logo" class="hero__logo" />
+            </div>
+
+            <div class="hero__eyebrow" data-reveal data-reveal-delay="200">
+                <span>D</span><span>E</span><span>V</span><span>O</span><span>S</span><span>U</span><span>S</span>
+            </div>
+
+            <h1 class="hero__wordmark" data-reveal data-reveal-delay="300">
+                <span class="hero__wordmark-line">DevosUS</span>
+            </h1>
+
+            <p class="hero__tagline" data-reveal data-reveal-delay="500">
+                Building something <em>powerful.</em>
+            </p>
+
+            <p class="hero__subtext" data-reveal data-reveal-delay="650">
+                We are preparing something unique — a new signal at the intersection
+                of engineering, craft and foresight.
+            </p>
+
+            <div class="hero__meta" data-reveal data-reveal-delay="800">
+                <div class="hero__meta-item">
+                    <span class="hero__meta-label">Phase</span>
+                    <span class="hero__meta-value">01 &mdash; Foundations</span>
+                </div>
+                <div class="hero__meta-divider" aria-hidden="true"></div>
+                <div class="hero__meta-item">
+                    <span class="hero__meta-label">Launch</span>
+                    <span class="hero__meta-value">Soon™</span>
+                </div>
+                <div class="hero__meta-divider" aria-hidden="true"></div>
+                <div class="hero__meta-item">
+                    <span class="hero__meta-label">Index</span>
+                    <span class="hero__meta-value hero__meta-value--mono" id="liveClock">--:--:--</span>
+                </div>
+            </div>
+
+            <div class="hero__scroll" data-reveal data-reveal-delay="1000" aria-hidden="true">
+                <span>Scroll</span>
+                <div class="hero__scroll-line"></div>
+            </div>
+        </section>
+
+        <!-- FEATURES -->
+        <section class="features" id="features">
+            <div class="features__header" data-reveal>
+                <span class="features__kicker">/ 02 · Principles</span>
+                <h2 class="features__title">Three forces, one direction.</h2>
+            </div>
+
+            <div class="features__grid">
+
+                <article class="feature-card" data-reveal data-reveal-delay="100">
+                    <div class="feature-card__num">01</div>
+                    <div class="feature-card__icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="g1" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0" stop-color="#3AB4FF"/>
+                                    <stop offset="1" stop-color="#1E3FA8"/>
+                                </linearGradient>
+                            </defs>
+                            <path d="M24 4 L29 19 L44 24 L29 29 L24 44 L19 29 L4 24 L19 19 Z" stroke="url(#g1)" stroke-width="1.5" stroke-linejoin="round"/>
+                            <circle cx="24" cy="24" r="4" fill="url(#g1)"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-card__title">Innovation</h3>
+                    <p class="feature-card__body">
+                        We build from first principles. Each decision questioned,
+                        each line of code with intent.
+                    </p>
+                    <div class="feature-card__meta">
+                        <span>Δ</span><span>First principles</span>
+                    </div>
+                </article>
+
+                <article class="feature-card feature-card--featured" data-reveal data-reveal-delay="200">
+                    <div class="feature-card__num">02</div>
+                    <div class="feature-card__icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="g2" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0" stop-color="#6BCBFF"/>
+                                    <stop offset="1" stop-color="#1E5FD0"/>
+                                </linearGradient>
+                            </defs>
+                            <rect x="6" y="10" width="36" height="28" rx="3" stroke="url(#g2)" stroke-width="1.5"/>
+                            <path d="M14 20 L18 24 L14 28" stroke="url(#g2)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M22 28 H34" stroke="url(#g2)" stroke-width="1.5" stroke-linecap="round"/>
+                            <circle cx="24" cy="6" r="1.5" fill="url(#g2)"/>
+                            <circle cx="24" cy="42" r="1.5" fill="url(#g2)"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-card__title">Technology</h3>
+                    <p class="feature-card__body">
+                        Modern stack, measured choices. Systems built to outlast
+                        the noise of a trend cycle.
+                    </p>
+                    <div class="feature-card__meta">
+                        <span>∞</span><span>Built to last</span>
+                    </div>
+                </article>
+
+                <article class="feature-card" data-reveal data-reveal-delay="300">
+                    <div class="feature-card__num">03</div>
+                    <div class="feature-card__icon">
+                        <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                            <defs>
+                                <linearGradient id="g3" x1="0" y1="0" x2="48" y2="48" gradientUnits="userSpaceOnUse">
+                                    <stop offset="0" stop-color="#3AB4FF"/>
+                                    <stop offset="1" stop-color="#0A1B4E"/>
+                                </linearGradient>
+                            </defs>
+                            <circle cx="24" cy="24" r="18" stroke="url(#g3)" stroke-width="1.5"/>
+                            <path d="M24 6 V24 L36 32" stroke="url(#g3)" stroke-width="1.5" stroke-linecap="round"/>
+                            <circle cx="24" cy="24" r="2" fill="url(#g3)"/>
+                        </svg>
+                    </div>
+                    <h3 class="feature-card__title">Future</h3>
+                    <p class="feature-card__body">
+                        We don't chase horizons — we draw them. What we ship now
+                        is a preview of what we'll ship next.
+                    </p>
+                    <div class="feature-card__meta">
+                        <span>→</span><span>Forward-looking</span>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer" data-reveal>
+        <div class="footer__inner">
+            <div class="footer__left">
+                <img src="logo.png" alt="" class="footer__logo" />
+                <div>
+                    <div class="footer__brand">DevosUS</div>
+                    <div class="footer__tag">In silence, we build.</div>
+                </div>
+            </div>
+
+            <div class="footer__center">
+                <span class="footer__label">Contact</span>
+                <a class="footer__email" href="mailto:hello@devosus.com">
+                    hello<span class="footer__email-at">@</span>devosus.com
+                </a>
+            </div>
+
+            <div class="footer__right">
+                <span class="footer__label">Signal</span>
+                <div class="footer__signal" aria-hidden="true">
+                    <span></span><span></span><span></span><span></span><span></span>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer__bar">
+            <span>&copy; <span id="year">2026</span> DevosUS. All rights reserved.</span>
+            <span class="footer__bar-mono">V0.1.0 · PLACEHOLDER · BUILD <span id="build">00000</span></span>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
